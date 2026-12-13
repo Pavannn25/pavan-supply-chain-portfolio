@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pavan Teja Sai Boragapu — Supply Chain Management graduate, logistics, inventory analytics and workflow automation.">
+<title>Pavan Teja Sai Boragapu | Supply Chain Portfolio</title>
+<style>
+:root{--ink:#17232b;--muted:#68777e;--paper:#fbfcfa;--white:#fff;--line:#e5ebe7;--teal:#21c7b7;--teal-dark:#087f78;--yellow:#ffd84d;--pale:#e9f8f5;--shadow:0 18px 50px #142c2510}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+.nav{position:sticky;top:0;z-index:20;background:#fbfcfaeF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.navin{height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:12px;letter-spacing:.12em;font-weight:900}.brand span{color:var(--teal-dark)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:12px;font-weight:650}.navlinks a:hover{color:var(--teal-dark)}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:6px;padding:10px 15px;font-size:12px;font-weight:800;background:var(--white);transition:.2s}.btn:hover{border-color:var(--teal);transform:translateY(-2px)}.btn.primary{background:var(--teal);border-color:var(--teal);color:#073a36}
+.hero{display:grid;grid-template-columns:1fr;gap:30px;align-items:start;padding:72px 0 56px;min-height:0}.eyebrow{font-size:10px;font-weight:900;letter-spacing:.19em;color:var(--teal-dark);text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:22px;height:2px;background:var(--yellow);vertical-align:middle;margin:0 9px 3px 0}h1{font-size:clamp(43px,6vw,72px);letter-spacing:-.065em;line-height:1.02;margin:20px 0 18px;font-weight:850}.accent{color:var(--teal-dark)}.lead{font-size:18px;line-height:1.5;color:#4c5c62;max-width:560px}.intro{color:var(--muted);max-width:570px;margin:17px 0 26px;font-size:14px}.actions{display:flex;gap:10px;flex-wrap:wrap}.hero-art{position:relative;width:min(100%,900px);height:360px;min-height:360px;margin:28px auto 0;background:linear-gradient(145deg,#f1fbf8,#fff 72%);border:1px solid #e5f1ec;border-radius:12px;overflow:hidden}.art-caption{position:absolute;left:24px;top:22px;font-size:10px;letter-spacing:.16em;font-weight:900;color:#77908a}.art-grid{position:absolute;inset:0;background-image:linear-gradient(#d9e9e455 1px,transparent 1px),linear-gradient(90deg,#d9e9e455 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(130deg,#000,transparent 85%)}
+.hero-svg{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain}
+.float-plane{animation:planePath 8s ease-in-out infinite}.float-ship{animation:shipPath 9s ease-in-out infinite}.float-truck{animation:truckPath 7s ease-in-out infinite}.prop{transform-origin:center;animation:rotor 1s linear infinite}.wave{animation:wave 3s ease-in-out infinite}.spark{animation:blink 2.5s ease-in-out infinite}
+@keyframes planePath{0%,100%{transform:translate(0,0)}50%{transform:translate(10px,-7px)}}@keyframes shipPath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-3px)}}@keyframes truckPath{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}@keyframes rotor{to{transform:rotate(360deg)}}@keyframes wave{0%,100%{transform:translateX(0);opacity:.55}50%{transform:translateX(7px);opacity:1}}@keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.stat{padding:14px 15px;border-left:2px solid var(--yellow);background:#fff}.stat strong{display:block;font-size:19px;line-height:1.3}.stat span{font-size:10px;color:var(--muted)}
+section{padding:58px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:23px}.section-head h2{font-size:clamp(27px,4vw,38px);letter-spacing:-.045em;line-height:1.1;margin:8px 0 0}.section-note{max-width:390px;font-size:12px;color:var(--muted)}.about{display:grid;grid-template-columns:.7fr 1.3fr;gap:26px}.about-aside{padding:25px;border-radius:9px;background:var(--pale);border:1px solid #d8efea}.about-aside strong{font-size:20px;line-height:1.25;display:block}.about-copy{padding:24px 0;color:#58666b}.about-copy p{margin:0 0 12px}
+.motion-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.motion-card{border:1px solid var(--line);border-radius:9px;background:#fff;overflow:hidden}.motion-art{height:175px;position:relative;background:linear-gradient(180deg,#f1faf8,#fff);display:grid;place-items:center}.motion-art svg{width:88%;height:90%}.motion-info{padding:14px 16px 17px;border-top:1px solid var(--line)}.motion-info h3{margin:0;font-size:15px}.motion-info p{margin:4px 0 0;color:var(--muted);font-size:11px}.motion-art .vehicle{animation:vehicle 6s ease-in-out infinite}.motion-art .vehicle.slow{animation-duration:9s}.motion-art .wheel{transform-origin:center;animation:rotor 2s linear infinite}.motion-art .waterline{animation:wave 3s ease-in-out infinite}.motion-art .workerarm{transform-origin:top;animation:scan 3s ease-in-out infinite}
+@keyframes vehicle{0%,100%{transform:translateX(-4px)}50%{transform:translateX(8px)}}@keyframes scan{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(8deg)}}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:9px;padding:22px;transition:.2s}.card:hover{border-color:#9edfd6;box-shadow:var(--shadow);transform:translateY(-3px)}.card h3{font-size:17px;margin:0 0 6px}.card p,.card li{font-size:12px;color:var(--muted)}.card ul{padding-left:18px;margin:10px 0 0}.card li{margin:5px 0}.pill{display:inline-block;background:var(--pale);color:var(--teal-dark);font-size:9px;letter-spacing:.12em;font-weight:900;padding:4px 8px;border-radius:3px;margin-bottom:10px}.timeline{display:grid;gap:14px}.job{display:grid;grid-template-columns:230px 1fr;gap:24px;padding:22px;background:#fff;border:1px solid var(--line);border-radius:9px}.job-title{font-weight:850}.job-org{font-size:12px;color:var(--teal-dark);font-weight:750}.job-date{font-size:11px;color:var(--muted)}.job ul{margin:0;padding-left:18px}.job li{font-size:12px;color:var(--muted);margin:4px 0}.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.skill{background:#fff;border:1px solid var(--line);padding:15px;border-radius:7px;font-size:12px;font-weight:750}.skill small{display:block;color:var(--muted);font-weight:500;margin-top:4px}.education{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.edu{padding:20px;border:1px solid var(--line);border-radius:8px;background:#fff}.edu h3{margin:0;font-size:15px}.edu p{margin:5px 0 0;font-size:12px;color:var(--muted)}.contact-panel{background:#102e32;color:#fff;border-radius:10px;padding:35px;display:flex;justify-content:space-between;align-items:center;gap:20px}.contact-panel p{color:#b8d2ce;font-size:13px;margin:5px 0 0}.contact-panel h2{margin:0;font-size:28px;letter-spacing:-.04em}.contact-panel .btn{background:var(--yellow);border-color:var(--yellow);color:#1c2a2a}.footer{padding:28px 0 38px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:15px;border-top:1px solid var(--line);margin-top:45px}
+.reveal{opacity:0;transform:translateY(13px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:850px){.navlinks{display:none}.hero{grid-template-columns:1fr;gap:25px;padding-top:50px}.hero-art{height:320px;min-height:320px}.about{grid-template-columns:1fr;gap:10px}.motion-grid{grid-template-columns:repeat(2,1fr)}.skills{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){.wrap{width:min(100% - 30px,1120px)}.navin{height:60px}.hero{padding:42px 0}.hero-art{height:270px;min-height:270px}.stats{gap:7px}.stat{padding:10px}.stat strong{font-size:16px}.motion-grid,.cards,.education{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:8px}.section-head{display:block}.section-note{margin-top:10px}.contact-panel{display:block;padding:25px}.contact-panel .btn{margin-top:18px}.footer{display:block}.footer span{display:block;margin:5px 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Focused animation system: animated route map + loaded freight train only */
+.hero-art{background:#f4faf8;border:1px solid #e1eee9;border-radius:10px}
+.hero-svg{inset:0;width:100%;height:100%}
+
+
+.focus-grid{display:grid;grid-template-columns:1fr;gap:22px}
+.focus-card{display:grid;grid-template-columns:1.15fr .85fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.focus-art{min-height:250px;background:#f4faf8;display:flex;align-items:center;overflow:hidden}
+.focus-art svg{width:100%;height:auto;display:block}
+.focus-copy{padding:30px;align-self:center}
+.focus-copy h3{font-size:20px;letter-spacing:-.03em;margin:7px 0}
+.focus-copy p{font-size:13px;color:var(--muted);max-width:440px;margin:8px 0 0}
+.map-tracker{offset-path:path("M 83 82 C 155 28 215 192 286 112 S 404 45 478 169");animation:mapRoute 11s linear infinite}
+
+@keyframes mapRoute{from{offset-distance:0%}to{offset-distance:100%}}
+
+@media(max-width:760px){.focus-card{grid-template-columns:1fr}.focus-art{min-height:190px}.focus-copy{padding:20px}.hero-art{height:320px;min-height:320px}}
+@media(prefers-reduced-motion:reduce){.route-marker,.map-tracker{animation:none!important}.hero-art .freight-train animateTransform,.hero-art .hero-svg animateMotion{display:none}}
+
+
+/* Reliable SVG-native train motion: full consist travels across the entire track. */
+.train-art svg{width:100%;height:auto;min-height:190px}
+.train-art{overflow:hidden}
+.train-art .train-run{will-change:transform}
+@media(prefers-reduced-motion:reduce){.train-art .train-run animateTransform{display:none}}
+
+
+/* Business process section: explanatory content instead of decorative transport artwork */
+.process-flow{display:grid;grid-template-columns:1fr 52px 1.18fr 52px 1fr;align-items:stretch;gap:8px}
+.process-step{background:#fff;border:1px solid var(--line);border-radius:9px;padding:20px;display:flex;flex-direction:column;min-width:0}
+.step-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.step-no{font-size:11px;font-weight:900;color:var(--teal-dark);background:var(--pale);border-radius:4px;padding:5px 8px}
+.step-type{font-size:9px;font-weight:900;letter-spacing:.12em;color:#87968f}
+.step-icon{width:54px;height:54px;border-radius:12px;margin:18px 0 10px;display:grid;place-items:center;font-size:14px;font-weight:950;color:#173a39;border:1px solid #d4ebe4;background:linear-gradient(145deg,#e9f8f4,#fff)}
+.supplier-icon{background:linear-gradient(145deg,#fff5d5,#fff)}.hub-icon{background:linear-gradient(145deg,#dff5f0,#fff)}.customer-icon{background:linear-gradient(145deg,#e8f1ff,#fff)}
+.process-step h3{font-size:17px;margin:0 0 5px}.process-step>p{font-size:12px;color:var(--muted);margin:0 0 8px}.process-step ul{padding-left:17px;margin:5px 0 14px}.process-step li{font-size:11px;color:var(--muted);margin:5px 0}
+.business-outcome{margin-top:auto;border-top:1px solid var(--line);padding-top:11px;display:grid;gap:3px}.business-outcome strong{font-size:10px;color:var(--teal-dark);text-transform:uppercase;letter-spacing:.1em}.business-outcome span{font-size:11px;color:#58666b}
+.flow-connector{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:9px;color:#72847d;font-size:9px;text-align:center}.flow-connector i{display:block;width:100%;height:2px;background:#a9d9ce;position:relative}.flow-connector i:after{content:"";position:absolute;right:0;top:-4px;border-left:7px solid #16a99c;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.ai-layer{margin-top:20px;padding:25px;border:1px solid #d8ece6;background:#f2faf7;border-radius:10px}.ai-heading{max-width:720px}.ai-heading h3{font-size:21px;letter-spacing:-.035em;margin:7px 0}.ai-heading>p{font-size:12px;color:var(--muted);margin:0}.ai-support-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}.ai-support-grid>div{background:#fff;border:1px solid #e1eee9;border-radius:7px;padding:14px}.ai-support-grid b{font-size:12px}.ai-support-grid p{font-size:11px;color:var(--muted);margin:5px 0 0}.project-bridge{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:17px;padding-top:15px;border-top:1px solid #d8e9e3}.project-bridge strong{font-size:11px;color:var(--teal-dark)}.project-bridge span{font-size:11px;color:#58666b;flex:1;min-width:220px}.project-bridge a{font-size:11px;font-weight:850;color:var(--teal-dark);white-space:nowrap}
+@media(max-width:900px){.process-flow{grid-template-columns:1fr}.flow-connector{min-height:30px}.flow-connector i{width:2px;height:18px}.flow-connector i:after{right:-4px;top:auto;bottom:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:7px solid #16a99c;border-bottom:0}.ai-support-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.ai-support-grid{grid-template-columns:1fr}.ai-layer{padding:17px}.process-step{padding:17px}}
+
+
+/* Portfolio case studies: make the candidate's actions, methods and business value explicit. */
+.work-cases{display:grid;gap:18px}
+.work-case{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px}
+.case-index{font-size:9px;font-weight:950;letter-spacing:.15em;color:var(--teal-dark);margin-bottom:10px}
+.case-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}
+.case-heading h3{font-size:20px;letter-spacing:-.035em;margin:7px 0 0}
+.status{font-size:9px;font-weight:850;color:#8a6500;background:#fff6d8;border:1px solid #f2e3a6;border-radius:4px;padding:6px 8px;white-space:nowrap}
+.status.complete{color:#087f78;background:#e9f8f5;border-color:#ccebe3}
+.case-summary{font-size:13px;color:#52636a;max-width:900px;margin:12px 0 18px}
+.case-columns{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.case-columns>div{padding:16px;background:#f7faf8;border:1px solid #edf2ef;border-radius:7px}
+.case-columns h4{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark);margin:0 0 8px}
+.case-columns ul{margin:0;padding-left:17px}
+.case-columns li{font-size:11px;color:#59686c;margin:7px 0}
+.case-truth{font-size:11px;color:#65736f;border-top:1px solid var(--line);padding-top:12px;margin:16px 0 0}
+@media(max-width:760px){.case-heading{display:block}.status{display:inline-block;margin-top:10px}.case-columns{grid-template-columns:1fr}.work-case{padding:18px}}
+
+
+/* Responsive hero route canvas: preserve the complete railway track and train composition. */
+.hero-art{isolation:isolate}
+.hero-art .hero-svg{overflow:visible}
+.hero-art .freight-train{transform-box:view-box}
+.hero-art text{paint-order:stroke;stroke:#f4faf8;stroke-width:1.4px;stroke-linejoin:round}
+@media(max-width:580px){.hero-art{width:100%;height:290px;min-height:290px}.art-caption{left:14px;top:14px;font-size:8px}}
+
+
+.project-link{display:inline-flex;align-items:center;gap:5px;margin-top:9px;padding:7px 11px;border:1px solid #bfe5dc;border-radius:5px;background:#f2faf7;color:#087f78;font-size:11px;font-weight:850;transition:.2s}
+.project-link:hover{background:#e3f5ef;border-color:#16a99c;transform:translateY(-1px)}
+
+
+
+/* Restored steady route-map and freight-train animation */
+
+.hero-art .freight-train{transform-box:view-box}
+
+@media(prefers-reduced-motion:reduce){.hero-art .freight-train animateTransform,.hero-art .hero-svg animateMotion{display:none}}
+
+
+/* Clean centered route illustration sizing */
+.hero-art{overflow:hidden}
+.hero-art .hero-svg{max-width:100%;max-height:100%;object-fit:contain}
+@media(max-width:580px){.hero-art{margin-top:20px}.hero-art .hero-svg{width:100%;height:100%}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap navin"><a class="brand" href="#home">PAVAN <span>TEJA SAI</span></a><div class="navlinks"><a href="#about">Profile</a><a href="#journey">Logistics</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="Pavan_Teja_Sai_B_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume ↗</a></div></div></nav>
+<main class="wrap" id="home">
+<header class="hero"><div><div class="eyebrow">Supply chain · Logistics · Analytics</div><h1>Connecting the dots in <span class="accent">supply chains.</span></h1><div class="lead">I turn supply-chain information into practical actions — improving visibility, supporting better decisions and making everyday processes easier to manage.</div><p class="intro">I completed my MSc in Supply Chain Management at Dublin Business School, where I developed a strong foundation in inventory optimisation, logistics, demand forecasting and supply-chain risk. I have worked hands-on with business inventory and sales data, built spreadsheet-based analysis for promotional decisions, and developed an Apps Script and n8n automation concept to reduce repetitive stock checks. My dissertation examined how organisations adopt AI for forecasting, risk management and supply-chain performance. I am a fast learner, analytical and comfortable getting into the detail — from checking data quality to turning a business problem into a clear workflow. I am now looking to bring that mindset to a graduate or junior supply-chain, logistics or operations team.</p><div class="actions"><a class="btn primary" href="Pavan_Teja_Sai_B_Resume.pdf" download>Download Resume ↓</a><a class="btn" href="#projects">View Projects ↓</a><a class="btn" href="#experience">View Experiences ↓</a><a class="btn" href="#contact">Contact Me</a></div><div class="stats"><div class="stat"><strong>84</strong><span>Research participants</span></div><div class="stat"><strong>MSc</strong><span>Supply Chain Management</span></div><div class="stat"><strong>n8n</strong><span>Automation project</span></div></div></div>
+<div class="hero-art">
+<div class="art-caption">SUPPLY CHAIN NETWORK · LIVE ROUTE CONCEPT</div>
+<svg class="hero-svg" viewBox="0 0 900 360" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Animated supply chain route connecting supplier, distribution centre and customer, with a freight train carrying containers along railway tracks">
+<defs>
+ <linearGradient id="sceneBg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7fcfa"/><stop offset="1" stop-color="#edf7f3"/></linearGradient>
+ <pattern id="sceneDots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#c8e1d9"/></pattern>
+ <linearGradient id="containerTeal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20b8a8"/><stop offset="1" stop-color="#0d9288"/></linearGradient>
+</defs>
+<rect x="8" y="8" width="884" height="344" rx="13" fill="url(#sceneBg)"/>
+<rect x="8" y="8" width="884" height="344" rx="13" fill="url(#sceneDots)" opacity=".62"/>
+<!-- Simplified network regions -->
+<path d="M72 92 L151 48 245 62 282 111 240 157 145 164 82 132Z" fill="#dcefe8"/>
+<path d="M350 64 L452 42 554 70 584 126 520 164 411 146 365 111Z" fill="#e2f1ec"/>
+<path d="M646 85 L735 54 828 86 846 143 784 174 686 153 642 119Z" fill="#dcefe8"/>
+<!-- Supplier to DC to customer route -->
+<path d="M164 119 C265 180 350 183 450 145 S646 95 750 124" fill="none" stroke="#a8d9ce" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 13"/>
+<path d="M164 119 C265 180 350 183 450 145 S646 95 750 124" fill="none" stroke="#159f94" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 10"/>
+<g fill="#fff" stroke="#24363a" stroke-width="3">
+ <circle cx="164" cy="119" r="13"/><circle cx="450" cy="145" r="13"/><circle cx="750" cy="124" r="13"/>
+</g>
+<g fill="#16a99c"><circle cx="164" cy="119" r="5"/><circle cx="450" cy="145" r="5"/><circle cx="750" cy="124" r="5"/></g>
+<g font-family="Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="1.1" fill="#405b57" text-anchor="middle">
+ <text x="164" y="91">SUPPLIER</text><text x="450" y="178">DISTRIBUTION CENTRE</text><text x="750" y="96">CUSTOMER</text>
+</g>
+<!-- Route progress marker -->
+<circle r="8" fill="#ffd84d" stroke="#24363a" stroke-width="2">
+ <animateMotion dur="9s" repeatCount="indefinite" path="M164 119 C265 180 350 183 450 145 S646 95 750 124"/>
+</circle>
+<!-- Rail corridor -->
+<path d="M26 264 H874" stroke="#b7c9c2" stroke-width="22" stroke-linecap="round"/>
+<path d="M26 258 H874 M26 270 H874" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M44 247v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34m42-34v34" stroke="#a9845d" stroke-width="5"/>
+<text x="38" y="314" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="2" fill="#728b84">RAIL FREIGHT · CONTAINER MOVEMENT</text>
+<!-- Freight train: wagons behind, locomotive leading at the right; travels right-to-left. -->
+<g class="freight-train">
+ <!-- Order left-to-right: Wagon 3, Wagon 2, Wagon 1, then locomotive.
+      The locomotive leads at the right and pulls the wagons left-to-right. -->
+ <animateTransform attributeName="transform" type="translate" from="-570 0" to="920 0" dur="17s" repeatCount="indefinite"/>
+ <!-- Wagon 3 -->
+ <g>
+  <rect x="0" y="218" width="124" height="30" rx="4" fill="#fff" stroke="#25383c" stroke-width="3"/>
+  <rect x="7" y="187" width="52" height="31" fill="url(#containerTeal)" stroke="#25383c" stroke-width="2"/>
+  <rect x="64" y="187" width="52" height="31" fill="#ffd84d" stroke="#25383c" stroke-width="2"/>
+  <path d="M17 192v21m10-21v21m10-21v21m37-21v21m10-21v21m10-21v21" stroke="#fff" stroke-width="1.5" opacity=".7"/>
+  <circle cx="25" cy="250" r="7" fill="#25383c"/><circle cx="99" cy="250" r="7" fill="#25383c"/>
+ </g>
+ <!-- Wagon 2 -->
+ <g>
+  <rect x="132" y="218" width="124" height="30" rx="4" fill="#fff" stroke="#25383c" stroke-width="3"/>
+  <rect x="139" y="187" width="52" height="31" fill="#ffd84d" stroke="#25383c" stroke-width="2"/>
+  <rect x="196" y="187" width="52" height="31" fill="url(#containerTeal)" stroke="#25383c" stroke-width="2"/>
+  <path d="M149 192v21m10-21v21m10-21v21m37-21v21m10-21v21m10-21v21" stroke="#fff" stroke-width="1.5" opacity=".7"/>
+  <circle cx="157" cy="250" r="7" fill="#25383c"/><circle cx="231" cy="250" r="7" fill="#25383c"/>
+ </g>
+ <!-- Wagon 1 -->
+ <g>
+  <rect x="264" y="218" width="124" height="30" rx="4" fill="#fff" stroke="#25383c" stroke-width="3"/>
+  <rect x="271" y="187" width="52" height="31" fill="url(#containerTeal)" stroke="#25383c" stroke-width="2"/>
+  <rect x="328" y="187" width="52" height="31" fill="#ffd84d" stroke="#25383c" stroke-width="2"/>
+  <path d="M281 192v21m10-21v21m10-21v21m37-21v21m10-21v21m10-21v21" stroke="#fff" stroke-width="1.5" opacity=".7"/>
+  <circle cx="289" cy="250" r="7" fill="#25383c"/><circle cx="363" cy="250" r="7" fill="#25383c"/>
+ </g>
+ <!-- Locomotive at the leading right end, facing right -->
+ <g>
+  <rect x="397" y="199" width="142" height="49" rx="8" fill="url(#containerTeal)" stroke="#25383c" stroke-width="3"/>
+  <path d="M413 210h38v23h-38zM458 210h38v23h-38z" fill="#e9f8f4" stroke="#25383c" stroke-width="2"/>
+  <path d="M524 209h15v24h-15z" fill="#ffd84d" stroke="#25383c" stroke-width="2"/>
+  <circle cx="427" cy="250" r="8" fill="#25383c"/><circle cx="503" cy="250" r="8" fill="#25383c"/>
+ </g>
+</g>
+</svg>
+</div></header>
+
+<section id="about" class="reveal"><div class="section-head"><div><div class="eyebrow">01 / Profile</div><h2>Curious about how operations connect.</h2></div></div><div class="about"><div class="about-aside"><strong>From planning and inventory to delivery.</strong><p style="font-size:12px;color:var(--muted)">A graduate perspective with a practical, analytical mindset.</p></div><div class="about-copy"><p>MSc Supply Chain Management graduate from Dublin Business School with academic grounding in logistics, inventory optimisation, forecasting, risk management and supply-chain performance. I bring practical exposure to inventory records, order coordination, operational follow-up and Excel-based reporting, alongside quantitative research using SPSS.</p><p>I am seeking graduate and junior opportunities where I can support accurate information flow, dependable coordination and continuous improvement across supply chain, logistics and operations teams.</p></div></div></section>
+
+<section id="journey" class="reveal">
+<div class="section-head">
+ <div><div class="eyebrow">02 / Applied supply-chain work</div><h2>How I turn operational problems into practical solutions.</h2></div>
+ <p class="section-note">Examples of how I worked with business data, identified process gaps and designed tools to make day-to-day decisions easier.</p>
+</div>
+<div class="work-cases">
+ <article class="work-case">
+  <div class="case-index">PROJECT 01 · AI ADOPTION RESEARCH</div>
+  <div class="case-heading"><div><span class="pill">MSc DISSERTATION · SPSS · AI IN SUPPLY CHAINS</span><h3>AI Adoption in Forecasting, Risk Management & Supply Chain Performance</h3></div><span class="status complete">Research completed</span></div>
+  <p class="case-summary"><strong>Dissertation:</strong> The Impact of Artificial Intelligence Adoption on Forecasting Accuracy, Risk Management Effectiveness, and Supply Chain Performance: Evidence from Irish Organisations.</p>
+  <div class="case-columns">
+   <div><h4>How I carried out the research</h4><ul><li>Designed a quantitative, cross-sectional survey and collected responses from 84 supply-chain professionals.</li><li>Examined AI adoption alongside three business areas: forecasting accuracy, risk-management effectiveness and overall supply-chain performance.</li><li>Used SPSS to conduct descriptive statistics, reliability analysis, Pearson correlation and regression.</li><li>Interpreted the findings to understand how AI adoption was being used and whether the expected relationships were supported by the data.</li></ul></div>
+   <div><h4>How I translate the findings into practical use</h4><ul><li>Start with a specific business problem — for example, demand forecast errors or recurring supplier delays — rather than introducing AI without a clear purpose.</li><li>Use existing sales, inventory and lead-time data as the foundation; check data quality before relying on predictions.</li><li>Introduce AI-supported forecasts or risk flags in a focused pilot, with planners reviewing recommendations before acting.</li><li>Measure whether the pilot improves forecast accuracy, stock availability, response time or service levels.</li></ul></div>
+  </div>
+  <p class="case-truth"><strong>Research finding:</strong> AI adoption in the surveyed organisations was moderate and uneven. The overall relationships tested were not statistically significant. My conclusion therefore focuses on thoughtful implementation, data readiness and measurable evaluation — not assuming AI automatically improves performance.</p>
+ </article>
+ <article class="work-case">
+  <div class="case-index">PROJECT 02 · SUPPLIER PERFORMANCE & PROCUREMENT</div>
+  <div class="case-heading"><div><span class="pill">EXCEL · PIVOT TABLES · POWER BI / GOOGLE SHEETS</span><h3>Supplier Performance & OTIF Scorecard Analysis</h3><a class="project-link" href="https://sites.google.com/view/supplierotiflead-timescorecard/full-page-embed" target="_blank" rel="noopener noreferrer">View project ↗</a></div><span class="status complete">Project analysis</span></div>
+  <p class="case-summary">I analysed a supplier-delivery dataset covering 500+ purchase orders across 12 suppliers to understand delivery reliability, lead-time variation and order fulfilment performance. I used the On-Time In-Full (OTIF) measure to turn purchase-order history into a supplier scorecard that can support procurement decisions.</p>
+  <div class="case-columns">
+   <div><h4>How I did it</h4><ul>
+    <li>Structured purchase-order and receipt data to compare promised dates and quantities against actual delivery dates and quantities.</li>
+    <li>Built tracking logic and pivot summaries for OTIF performance, average days late, lead-time variance and short/partial deliveries.</li>
+    <li>Applied an 85% OTIF benchmark to flag suppliers requiring closer performance review.</li>
+    <li>Created supplier reliability tiers and monthly delivery-trend views for an executive scorecard.</li>
+   </ul></div>
+   <div><h4>What the analysis showed</h4><ul>
+    <li>Highlighted recurring late-delivery patterns among two Tier-1 suppliers.</li>
+    <li>Identified approximately ₹45,00,000 in purchase-order value exposed to late-shipment risk in the analysed dataset.</li>
+    <li>Recommended a three-day lead-time buffer for affected materials and a dual-sourcing split to reduce dependence on the weaker delivery lanes.</li>
+    <li>Presented the findings as actionable supplier follow-up, sourcing and planning recommendations.</li>
+   </ul></div>
+  </div>
+  
+ </article>
+ <article class="work-case">
+  <div class="case-index">PROJECT 03 · CLOUD KITCHEN ENABLEMENT</div>
+  <div class="case-heading"><div><span class="pill">GOOGLE SHEETS · APPS SCRIPT · WEB APP</span><h3>Developing an end-to-end supply chain toolkit for cloud kitchens</h3></div><span class="status">Prototype / in development</span></div>
+  <p class="case-summary">Many people starting a cloud kitchen have to coordinate suppliers, purchasing, ingredients, recipes, stock, daily orders and costs across separate tools. I am developing a reusable supply-chain toolkit concept to bring these activities into a more organised workflow. I began by reviewing a real cloud-kitchen workbook and mapping the information needed to manage day-to-day operations.</p>
+  <div class="case-columns">
+   <div><h4>What I did</h4><ul><li>Reviewed the workbook structure across 16 operational sheets, including Inventory, Daily Log, Materials, Zomato, Swiggy and Dashboard.</li><li>Identified formula compatibility issues, missing-sheet references and incomplete recipe/BOM information that needed to be addressed before reliable automation.</li><li>Designed a structured data model for products, batches, recipes, stock transactions, alerts, settings and order imports.</li><li>Developed the initial Apps Script and web-app structure, with FIFO stock handling, audit history and scheduled checks included in the workflow design.</li></ul></div>
+   <div><h4>How it helps the business</h4><ul><li>Brings key stock information into a more organised process instead of relying on repeated manual checks.</li><li>Supports earlier visibility of low-stock items and products approaching expiry through planned email and spreadsheet alerts.</li><li>Creates a clearer record of stock movements and helps staff follow consistent inventory steps.</li><li>Provides a foundation for more dependable purchasing, preparation and stock-control decisions.</li></ul></div>
+  </div>
+  <p class="case-truth"><strong>Current stage:</strong> The initial script structure and workflow design are in place. Deployment, recipe quantity validation, stock verification and end-to-end FIFO/expiry testing remain before it can be described as a live operational system. Direct Zomato/Swiggy API synchronisation is not claimed.</p>
+ </article>
+ <article class="work-case">
+  <div class="case-index">PROJECT 04 · SALES & PROMOTION ANALYSIS</div>
+  <div class="case-heading"><div><span class="pill">EXCEL / GOOGLE SHEETS · BUSINESS ANALYSIS</span><h3>Creating an Ads & Promotion Analyzer for restaurant sales</h3></div><span class="status">Prototype in development</span></div>
+  <p class="case-summary">I worked with restaurant sales and promotion information to make advertising and coupon decisions easier to evaluate. Instead of looking only at order value, I structured the analysis around the costs and deductions that affect the actual payout and profit.</p>
+  <div class="case-columns">
+   <div><h4>What I did</h4><ul><li>Organised sales inputs from Zomato and Swiggy for a selected analysis period.</li><li>Built calculations for platform deductions, advertising spend, coupon cost and estimated food cost.</li><li>Compared estimated payout and profit after the relevant costs rather than relying on gross sales alone.</li><li>Added ROI, break-even and scenario analysis to compare different advertising and coupon assumptions.</li></ul></div>
+   <div><h4>How it helps the business</h4><ul><li>Helps assess whether a promotion is likely to generate enough incremental profit to justify its cost.</li><li>Makes platform fees, discounts and advertising costs more visible in one analysis.</li><li>Supports more informed decisions about campaign budgets, coupon levels and promotional periods.</li><li>Gives the business a repeatable way to compare campaign scenarios before committing spend.</li></ul></div>
+  </div>
+  <p class="case-truth"><strong>Current stage:</strong> Prototype in development. I am refining the calculations, inputs and analysis flow; it is not yet a fully deployed business tool.</p>
+ </article>
+</div>
+</section>
+
+<section id="projects" class="reveal"><div class="section-head"><div><div class="eyebrow">03 / Technical toolkit</div><h2>Tools I use to support better decisions.</h2></div></div><div class="cards">
+
+ <article class="card"><span class="pill">POWER BI · KPI REPORTING</span><h3>Logistics & Supply Chain KPI Dashboard</h3><p>Academic/practical work exploring how operational data can be organised into a concise performance view.</p><ul><li>Focused on order fulfilment, inventory turnover and lead-time measures.</li><li>Practised data preparation, KPI selection and communicating operational patterns.</li></ul></article>
+ <article class="card"><span class="pill">EXCEL · INVENTORY</span><h3>Inventory & Demand Analysis</h3><p>Spreadsheet-based academic/practical work exploring stock availability, replenishment needs and demand-planning information.</p><ul><li>Organised inventory information for clearer operational follow-up.</li><li>Considered how accurate records support stock visibility and replenishment decisions.</li></ul></article>
+ <article class="card"><span class="pill">N8N · WORKFLOW AUTOMATION</span><h3>Cloud Kitchen Supply Chain Inventory & Alert Automation</h3><p>I am developing an n8n-based workflow to help cloud-kitchen operators monitor stock, spot replenishment needs and keep expiry information visible.</p><ul><li>Structuring item, category, stock quantity, reorder threshold and expiry information.</li><li>Designing low-stock and expiry alerts to focus attention on records requiring action.</li><li>Planning workflow steps for record checks, notifications and stock summaries.</li><li>Developing the concept towards a simple web-based inventory view.</li></ul><p><strong>Status:</strong> In development; not represented as a fully deployed system.</p></article>
+</div></section>
+
+<section id="experience" class="reveal"><div class="section-head"><div><div class="eyebrow">04 / Experience</div><h2>Professional experience.</h2></div></div><div class="timeline">
+<div class="job"><div><div class="job-title">Security Operations Centre (SOC) Security Officer</div><div class="job-org">Provincial Security Services Ltd. · Google site, Dublin</div><div class="job-date">September 2025 – Present</div></div><ul><li>Manage employee and visitor badge access, maintaining accurate records and access information.</li><li>Operate CCTV and alarm systems, monitor alerts and coordinate issue resolution.</li><li>Handle customer service enquiries and communicate with relevant teams to resolve operational issues.</li><li>Maintain operational records and track daily activities using Microsoft Excel, supporting accurate reporting and data management.</li></ul></div>
+<div class="job"><div><div class="job-title">Retail Operations Experience</div><div class="job-org">Corrib Oil – Texaco Shankill · Shankill, Dublin, Ireland</div><div class="job-date">February 2025 – September 2025</div></div><ul><li>Gained practical exposure to how the retail supply chain operates, from stock arriving at the store through to shelf availability and customer purchases.</li><li>Developed an understanding of stock replenishment, product availability, stock rotation and the importance of keeping products accessible to meet customer demand.</li><li>Observed how store operations depend on coordination between suppliers, deliveries, inventory records and day-to-day retail activity.</li><li>Strengthened my understanding of how accurate stock handling and timely replenishment contribute to a consistent customer experience.</li></ul></div>
+<div class="job"><div><div class="job-title">Supply Chain Management Intern</div><div class="job-org">Thai Supply Chain Management Company / Thai Casting · India</div><div class="job-date">July 2023 – March 2024</div></div><ul><li>Supported day-to-day supply-chain and logistics activities, including order coordination and operational follow-ups.</li><li>Updated inventory and stock-tracking records to support visibility of material availability.</li><li>Followed up on orders and logistics requirements with relevant team members and suppliers.</li><li>Used Excel-based tracking and reporting to organise operational information.</li></ul></div>
+</div></section>
+
+<section class="reveal"><div class="section-head"><div><div class="eyebrow">05 / Skills</div><h2>Tools & working knowledge.</h2></div></div><div class="skills"><div class="skill">Microsoft Excel<small>Working knowledge</small></div><div class="skill">Power BI<small>Foundational</small></div><div class="skill">SPSS<small>Applied in dissertation</small></div><div class="skill">SQL<small>Basic</small></div><div class="skill">SAP ERP<small>Fundamentals</small></div><div class="skill">n8n<small>Workflow project</small></div><div class="skill">Inventory management<small>Academic & practical</small></div><div class="skill">Demand planning<small>Foundational</small></div></div></section>
+
+<section id="education" class="reveal"><div class="section-head"><div><div class="eyebrow">06 / Education & service</div><h2>Learning and contributing.</h2></div></div><div class="education"><div class="edu"><h3>MSc Supply Chain Management</h3><p>Dublin Business School, Ireland · Completed 2026</p></div><div class="edu"><h3>Bachelor of Business Administration</h3><p>SRM University, India</p></div><div class="edu"><h3>International Service Director</h3><p>Rotaract · 2022–2023 · Supported international service initiatives, volunteer coordination, event planning and club communication.</p></div><div class="edu"><h3>Career interests</h3><p>Graduate Supply Chain Coordinator · Logistics Coordinator · Inventory Assistant · Supply Chain Analyst · Operations Coordinator</p></div></div></section>
+
+<section id="contact" class="reveal"><div class="contact-panel"><div><h2>Let's move good work forward.</h2><p>Open to graduate and junior opportunities in supply chain, logistics and operations.</p><p class="contact-links"><strong>Email:</strong> <a href="mailto:pavan25ie@gmail.com">pavan25ie@gmail.com</a></p></div><div class="contact-actions"><a class="btn" href="Pavan_Teja_Sai_B_Resume.pdf" download>Download Resume ↗</a><a class="btn" href="mailto:pavan25ie@gmail.com">Email Pavan ↗</a><a class="btn" href="https://www.linkedin.com/in/pavan250701/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="btn" href="https://github.com/Pavannn25/pavan-supply-chain-portfolio" target="_blank" rel="noreferrer">GitHub ↗</a></div></div></section>
+<footer class="footer"><span>© <span id="year"></span> Pavan Teja Sai Boragapu · Dublin, Ireland</span><span><a href="https://www.linkedin.com/in/pavan250701/" target="_blank" rel="noreferrer">LinkedIn ↗</a> · <a href="https://github.com/Pavannn25/pavan-supply-chain-portfolio" target="_blank" rel="noreferrer">GitHub ↗</a> · Built with HTML, CSS & JavaScript</span></footer>
+</main>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
